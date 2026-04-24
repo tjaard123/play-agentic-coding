@@ -4,6 +4,7 @@
 
 - https://github.com/philipjoubert/dojo-public/
 - https://awesome-copilot.github.com/
+- https://github.com/jgravelle/jcodemunch-mcp
 
 ## Copilot
 
